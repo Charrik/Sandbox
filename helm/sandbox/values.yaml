@@ -24,3 +24,13 @@ frontend:
     limits:
       cpu: "500m"
       memory: "512Mi"
+      
+db:
+  enabled: "true"
+  host: postgres
+  port: "5432"
+  user: postgres
+  password: postgres
+  name: postgres
+  sslmode: disable
+  image: postgres:15-alpine
