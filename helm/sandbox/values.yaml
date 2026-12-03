@@ -16,7 +16,7 @@ backend:
 frontend:
   replicas: 1
   port: 8888
-  nodePort: 30080
+  #nodePort: 30080
   resources:
     requests:
       cpu: "100m"
